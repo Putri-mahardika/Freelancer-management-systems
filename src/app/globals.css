@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --bg-alabaster: #F8F7F4;
+  --surface-white: #FFFFFF;
+  --border-subtle: #E2E8F0;
+  --navy-primary: #1E293B;
+  --coral-accent: #FF5A36;
+}
+
+body {
+  background-color: var(--bg-alabaster);
+  color: var(--navy-primary);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--coral-accent);
+  outline-offset: 2px;
+}
